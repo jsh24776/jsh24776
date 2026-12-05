@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="assets/thorfin.jpg" width="100%" />
+  <img src="assets/thors.png" width="80%" />
 
   <br/>
 
