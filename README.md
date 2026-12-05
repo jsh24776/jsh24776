@@ -122,7 +122,7 @@ I enjoy turning ideas into practical applications, experimenting with different 
 - Backend Development
 - Software Engineering
 
-### 📌 Current Focus
+###Current Focus
 - Building full-stack applications
 - Exploring AI and Machine Learning
 - Contributing to open-source projects
