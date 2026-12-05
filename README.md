@@ -79,7 +79,7 @@ I enjoy turning ideas into practical applications, experimenting with different 
 
 
 
-## 05. Currently Exploring
+## 04. Currently Exploring
 
 - Artificial Intelligence Integration
 - Machine Learning Applications
@@ -89,7 +89,7 @@ I enjoy turning ideas into practical applications, experimenting with different 
 
 ---
 
-## 06. Connect With Me
+## 05. Connect With Me
 
 <div align="center">
 
