@@ -103,6 +103,25 @@ I enjoy turning ideas into practical applications, experimenting with different 
 
 </div>
 
+---
+
+## 🛠️ Technologies & Skills
+
+**Programming Languages**
+- Python
+- JavaScript
+- Java
+
+**Tools & Technologies**
+- Git & GitHub
+- Machine Learning
+- Artificial Intelligence
+
+**Currently Learning**
+- Full-Stack Development
+- Backend Development
+- Software Engineering
+
 ### 📌 Current Focus
 - Building full-stack applications
 - Exploring AI and Machine Learning
