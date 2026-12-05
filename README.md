@@ -77,21 +77,7 @@ I enjoy turning ideas into practical applications, experimenting with different 
 
 ---
 
-## 04. GitHub Statistics
 
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jsh24776&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jsh24776&layout=compact&theme=tokyonight&hide_border=true" />
-
-  <br/><br/>
-
-  <img width="70%" src="https://streak-stats.demolab.com?user=jsh24776&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ## 05. Currently Exploring
 
