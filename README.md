@@ -1,7 +1,7 @@
 
 <div align="center">
 
-  <img src="assets/thors.png" width="80%" />
+  <img src="assets/musahi.jpg" width="80%" />
 
   <br/>
 
