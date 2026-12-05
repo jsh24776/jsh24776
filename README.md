@@ -102,3 +102,8 @@ I enjoy turning ideas into practical applications, experimenting with different 
   *Building, learning, and improving — one commit at a time.*
 
 </div>
+
+### 📌 Current Focus
+- Building full-stack applications
+- Exploring AI and Machine Learning
+- Contributing to open-source projects
